@@ -1,0 +1,6 @@
+[user]
+	name = Samir Kim
+	email = samir66-debug@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
